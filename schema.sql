@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS employee_crud;
+USE employee_crud;
+
+CREATE TABLE IF NOT EXISTS employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    position VARCHAR(100) NOT NULL
+);
